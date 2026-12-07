@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0856-score-of-parentheses](https://github.com/yashasvi1307/DSA-Practice/tree/master/0856-score-of-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/yashasvi1307/DSA-Practice/tree/master/1096-brace-expansion-ii) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/yashasvi1307/DSA-Practice/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/yashasvi1307/DSA-Practice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/yashasvi1307/DSA-Practice/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/yashasvi1307/DSA-Practice/tree/master/3884-first-matching-character-from-both-ends) |
 ## Backtracking
@@ -64,10 +65,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/yashasvi1307/DSA-Practice/tree/master/0053-maximum-subarray) |
 | [0678-valid-parenthesis-string](https://github.com/yashasvi1307/DSA-Practice/tree/master/0678-valid-parenthesis-string) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/yashasvi1307/DSA-Practice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Greedy
 |  |
 | ------- |
 | [0678-valid-parenthesis-string](https://github.com/yashasvi1307/DSA-Practice/tree/master/0678-valid-parenthesis-string) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/yashasvi1307/DSA-Practice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Bracket Sequences
 |  |
 | ------- |
