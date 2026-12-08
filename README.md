@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/yashasvi1307/DSA-Practice/tree/master/0150-evaluate-reverse-polish-notation) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/yashasvi1307/DSA-Practice/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2097-valid-arrangement-of-pairs](https://github.com/yashasvi1307/DSA-Practice/tree/master/2097-valid-arrangement-of-pairs) |
+| [2256-minimum-average-difference](https://github.com/yashasvi1307/DSA-Practice/tree/master/2256-minimum-average-difference) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/yashasvi1307/DSA-Practice/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Math
 |  |
@@ -146,4 +147,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/yashasvi1307/DSA-Practice/tree/master/2097-valid-arrangement-of-pairs) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/yashasvi1307/DSA-Practice/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
