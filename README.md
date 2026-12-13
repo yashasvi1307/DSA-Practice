@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0856-score-of-parentheses](https://github.com/yashasvi1307/DSA-Practice/tree/master/0856-score-of-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/yashasvi1307/DSA-Practice/tree/master/1096-brace-expansion-ii) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/yashasvi1307/DSA-Practice/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [1844-replace-all-digits-with-characters](https://github.com/yashasvi1307/DSA-Practice/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/yashasvi1307/DSA-Practice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/yashasvi1307/DSA-Practice/tree/master/2301-match-substring-after-replacement) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/yashasvi1307/DSA-Practice/tree/master/3561-resulting-string-after-adjacent-removals) |
